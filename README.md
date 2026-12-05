@@ -1,10 +1,10 @@
 # Hi, I'm Lazaros 👋
 
-**MSc Artificial Intelligence student** at Metropolitan College / University of East London (2026–2027), with a **BSc (Hons) Computer Science** completed in 2026. Focused on **applied machine learning** and **backend engineering**.
+**MSc Artificial Intelligence student** at Metropolitan College / University of East London (2026–2027), with a **BSc (Hons) Computer Science** completed in 2026. Focused on **applied machine learning**, including the API and backend side needed to put a model to use.
 
 I like building things end to end: training and evaluating a model properly, explaining its decisions, and serving it behind a tested, documented API.
 
-📍 Athens, Greece &nbsp;·&nbsp; 💼 Open to junior roles in **ML / AI Engineering**, **Data**, and **Backend Software Engineering** (on-site, hybrid or remote)
+📍 Athens, Greece &nbsp;·&nbsp; 💼 Open to junior roles in **ML / AI Engineering** and **Data** (on-site, hybrid or remote)
 
 ---
 
