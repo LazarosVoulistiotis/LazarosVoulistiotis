@@ -10,7 +10,7 @@ I like building things end to end: training and evaluating a model properly, exp
 
 ## 🔭 Right now
 
-- Studying for an MSc in AI: computer vision, machine learning on big data, intelligent systems
+- Studying for an MSc in AI: Big Data Analytics · Intelligent Systems · Machine Learning on Big Data · Artificial Intelligence and Machine Vision · Dissertation
 - Looking for my first role in tech, where I can work on real ML systems
 
 ---
