@@ -4,14 +4,14 @@
 
 I like building things end to end: training and evaluating a model properly, explaining its decisions, and serving it behind a tested, documented API.
 
-📍 Athens, Greece &nbsp;·&nbsp; 💼 Open to junior roles in **ML / AI Engineering** and **Data** (on-site, hybrid or remote)
+📍 Athens, Greece &nbsp;·&nbsp; 💼 Open to junior roles in **ML / AI Engineering** and **Data Science** (on-site, hybrid or remote)
 
 ---
 
 ## 🔭 Right now
 
 - Studying for an MSc in AI: computer vision, machine learning on big data, intelligent systems
-- Looking for my first role in tech, where I can work on real ML or backend systems
+- Looking for my first role in tech, where I can work on real ML systems
 
 ---
 
